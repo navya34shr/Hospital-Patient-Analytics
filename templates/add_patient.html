@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% from 'patient_form.html' import fields %}{% block heading %}Add patient{% endblock %}{% block content %}<form method="post" class="card form-card">{{fields()}}<div class="form-actions"><a class="btn secondary" href="/patients">Cancel</a><button class="btn">Save patient</button></div></form>{% endblock %}

@@ -1,0 +1,4 @@
+patient_code,full_name,age,gender,department,diagnosis,admission_date,discharge_date,status,risk_score
+HP-1001,Aarav Sharma,42,Male,Cardiology,Hypertension,2026-07-02,,Admitted,72
+HP-1002,Diya Patel,29,Female,Neurology,Migraine,2026-07-03,2026-07-06,Discharged,24
+HP-1003,Kabir Singh,67,Male,Orthopedics,Hip fracture,2026-07-04,,Critical,88

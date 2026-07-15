@@ -1,0 +1,6 @@
+Power BI integration
+1. Power BI Desktop > Get Data > MySQL database.
+2. Server: localhost:3306; Database: hospital_patient_portal.
+3. Select the patients table and load it.
+4. Recommended visuals: patient count by department, status donut, average risk score card, and admissions over time.
+5. Refresh with the MySQL connector after database updates.
